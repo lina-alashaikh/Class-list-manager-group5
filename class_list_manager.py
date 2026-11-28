@@ -16,6 +16,9 @@ def to_upper(names):
     for name in names:
         upper_names.append(name.upper())
     return upper_names
+    # Written by: Rama Al Haif (task 2)
+def search_name(names, name):
+    return name in names
     
 # ===== Each student adds her function ABOVE this line =====
 
@@ -25,5 +28,6 @@ def main():
     print("Number of names:", count_names(names))
     print("Sorted names:", sort_names(names))
     print("Uppercase names:", to_upper(names))
+    print("Is Sara in the list?", search_name(names, "Sara"))
     
 main()
