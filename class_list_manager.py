@@ -10,6 +10,12 @@ def count_names(names):
 # Written by: Tasnim Alnasser (task 3)
 def sort_names(names):
     return sorted(names)
+    # Written by: Jawaher Alosaimi (task 6)
+def to_upper(names):
+    upper_names = []
+    for name in names:
+        upper_names.append(name.upper())
+    return upper_names
     
 # ===== Each student adds her function ABOVE this line =====
 
@@ -18,4 +24,6 @@ def main():
     print("Class list:", names)
     print("Number of names:", count_names(names))
     print("Sorted names:", sort_names(names))
+    print("Uppercase names:", to_upper(names))
+    
 main()
